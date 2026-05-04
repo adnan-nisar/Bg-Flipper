@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Color Flipper</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Color Flipper</h1>
+  <div class="color-name" id="colorName">White</div>
+  <button onclick="changeColor()">Change Color</button>
+</div>
+
+<script>
+let colors = [
+ "Red",
+ "Blue",
+ "Yellow",
+ "Purple",
+ "Orange",
+ "Pink",
+ "Black",
+ "White",
+ "Gray",
+  "teal",
+  "cyan",
+  "Green",
+];
+
+function changeColor() {
+  let random = colors[Math.floor(Math.random() * colors.length)];
+  
+  document.body.style.backgroundColor = random;
+  document.getElementById("colorName").innerText = random;
+}
+</script>
+
+</body>
+</html>
